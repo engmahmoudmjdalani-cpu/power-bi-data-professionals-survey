@@ -13,4 +13,5 @@ Summarize who answered the survey and how they feel about their salary.
 ## Tools
 Power BI Desktop
 
-![Dashboard](dashboard.png)
+<img width="1177" height="674" alt="image" src="https://github.com/user-attachments/assets/01473ae0-5982-45a8-8541-8ef14ea0e86c" />
+
